@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DNR College Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <div class="login-card">
+
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h2>DNR College Portal</h2>
+        </div>
+
+        <div class="input-group">
+            <label>Username</label>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter Username">
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter Password">
+        </div>
+
+        <button onclick="login()">
+            Login
+        </button>
+
+        <p class="signup-text">
+
+            Don't have an account?
+
+            <a href="signup.html">
+
+                Sign Up
+
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
+
+<script src="data.js"></script>
+<script src="login.js"></script>
+
+</body>
+</html>

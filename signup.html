@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DNR College Registration</title>
+
+<link rel="stylesheet" href="signup.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+<div class="login-card signup-card">
+
+<h2>Create New Account</h2>
+
+<div class="row">
+
+<div class="input-group">
+<label>Full Name</label>
+<input type="text" id="name">
+</div>
+
+<div class="input-group">
+<label>Gender</label>
+
+<select id="gender">
+<option value="">Select</option>
+<option>Male</option>
+<option>Female</option>
+</select>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-group">
+
+<label>Category</label>
+
+<select id="category" onchange="changeCategory()">
+
+<option value="">Select</option>
+
+<option value="Student">Student</option>
+
+<option value="Faculty">Faculty</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>Date Of Birth</label>
+
+<input type="date" id="dob">
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-group">
+
+<label>Phone Number</label>
+
+<input type="text" id="phone">
+
+</div>
+
+<div class="input-group">
+
+<label>Email</label>
+
+<input type="email" id="email">
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-group">
+
+<label>Username</label>
+
+<input type="text" id="username">
+
+</div>
+
+<div class="input-group">
+
+<label>Password</label>
+
+<input type="password" id="password">
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-group">
+
+<label>Group / Department</label>
+
+<input type="text" id="group">
+
+</div>
+
+<div class="input-group">
+
+<label>Year Of Join</label>
+
+<input type="number" id="yearJoin">
+
+</div>
+
+</div>
+
+<div id="studentDiv" style="display:none">
+
+<div class="input-group">
+
+<label>Student ID</label>
+
+<input type="text" id="studentId">
+
+</div>
+
+</div>
+
+<div id="facultyDiv" style="display:none">
+
+<div class="input-group">
+
+<label>Employee ID</label>
+
+<input type="text" id="employeeId">
+
+</div>
+
+</div>
+
+<button onclick="registerUser()">
+
+Register
+
+</button>
+
+<p style="margin-top:20px;text-align:center;">
+
+Already Registered?
+
+<a href="index.html">
+
+Login
+
+</a>
+
+</p>
+
+</div>
+
+</div>
+
+<script src="data.js"></script>
+<script src="signup.js"></script>
+
+</body>
+
+</html>

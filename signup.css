@@ -1,0 +1,195 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6fb;
+}
+
+/* Container */
+
+.login-container{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+}
+
+/* Card */
+
+.signup-card{
+
+    width:900px;
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+}
+
+.signup-card h2{
+
+    text-align:center;
+
+    color:#0d6efd;
+
+    margin-bottom:30px;
+
+}
+
+/* Row */
+
+.row{
+
+    display:flex;
+
+    gap:20px;
+
+    margin-bottom:18px;
+
+}
+
+/* Input Group */
+
+.input-group{
+
+    flex:1;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.input-group label{
+
+    margin-bottom:6px;
+
+    font-weight:bold;
+
+    color:#333;
+
+}
+
+.input-group input,
+.input-group select{
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:6px;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+.input-group input:focus,
+.input-group select:focus{
+
+    border-color:#0d6efd;
+
+}
+
+/* Hidden Sections */
+
+#studentDiv,
+#facultyDiv{
+
+    margin-bottom:18px;
+
+}
+
+/* Button */
+
+button{
+
+    width:100%;
+
+    padding:13px;
+
+    border:none;
+
+    border-radius:6px;
+
+    background:#0d6efd;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#004fc5;
+
+}
+
+/* Login Link */
+
+p{
+
+    margin-top:20px;
+
+    text-align:center;
+
+}
+
+p a{
+
+    color:#0d6efd;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+p a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.signup-card{
+
+    width:100%;
+
+}
+
+.row{
+
+    flex-direction:column;
+
+}
+
+}
